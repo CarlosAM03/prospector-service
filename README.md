@@ -1,5 +1,12 @@
 # Prospector Service v1.0.0
 
+## Cierre académico
+
+Service v1.0.0 fue integrado y demostrado en el perfil académico Windows/WSL2 + Docker + Nginx + ngrok. Consultar [manifiesto congelado](ACADEMIC-RELEASE-v1.0.0.md) y [runbook de recuperación](docs/deployment-windows-ngrok.md). La aceptación funcional académica no sustituye pruebas de carga máxima, recuperación integral ni gates comerciales. Mantener el pin operativo; los commits documentales posteriores no requieren reconstrucción.
+
+---
+
+
 Candidato de servicio HTTP privado para Platform. Admite batches FIFO de 1–5 consultas Google Maps, con hasta cinco tenants activos, cinco usuarios activos por tenant y un proceso Engine por batch. La implementación usa un único coordinador y SQLite durable para metadatos. Los datos comerciales permanecen volátiles.
 
 - [Contrato batch y compatibilidad](docs/contracts/batch-api.v1.md)
